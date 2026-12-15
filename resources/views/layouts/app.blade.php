@@ -24,7 +24,7 @@
 </head>
 <body>
 <aside class="sidebar">
-    <div class="brand"><i class="bi bi-p-square-fill me-2"></i>ParkirKu</div>
+    
     <div class="small text-uppercase opacity-50 px-3 mb-2">Menu utama</div>
     <nav class="nav flex-column">
         <a class="nav-link {{ request()->routeIs('dashboard') ? 'active' : '' }}" href="{{ route('dashboard') }}"><i class="bi bi-grid me-2"></i>Dashboard</a>
