@@ -1,6 +1,6 @@
 @extends('layouts.app')
 @section('title','Edit Kendaraan')
-
+@section('heading','Edit Data Kendaraan')
 @section('content')
 <div class="panel p-4" style="max-width:760px"><form method="POST" action="{{ route('kendaraan.update',$kendaraan) }}">@csrf @method('PUT')
 <div class="mb-3"><label class="form-label fw-semibold">Nomor Polisi</label><input name="nomor_polisi" class="form-control" value="{{ old('nomor_polisi',$kendaraan->nomor_polisi) }}" required></div>
